@@ -1,0 +1,11 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and editor folders
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
